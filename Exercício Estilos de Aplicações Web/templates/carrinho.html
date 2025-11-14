@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Carrinho - Café Shakerato</title>
+   <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+   <header class="header">
+       <nav class="navbar">
+           <a href="/" class="logo">Café Shakerato</a>
+           <div class="nav-links">
+               <a href="/sobre">Sobre Nós</a>
+               <a href="/cardapio">Cardápio</a>
+               <a href="/contatos">Contato</a>
+           </div>
+       </nav>
+   </header>
+
+   <div class="cart">
+       <h2>Seu Carrinho</h2>
+       <div id="cart-items"></div>
+       <div class="cart-total" id="cart-total"></div>
+
+       <div style="text-align:right; margin-top:1rem;">
+           <button class="btn-finalizar" id="btn-finalizar">Finalizar Compra</button>
+       </div>
+
+       <div class="back-home">
+           <a href="/" class="btn-back">⬅ Voltar ao Início</a>
+       </div>
+   </div>
+
+   <script src="static/carrinho.js"></script>
+</body>
+</html>
